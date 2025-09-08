@@ -1,0 +1,63 @@
+
+Alex Lee 2019. Inheritance in Java Tutorial #86 [video]. YouTube. Available at: https://www.youtube.com/watch?v=zbVAU7lK25Q
+ (Accessed: 8 September 2025)
+
+Telusko, 2023. #42 This keyword in Java [video]. YouTube, 15 March. Available at: https://www.youtube.com/watch?v=k_SJOnVa_G0 (Accessed: 8 September 2025).
+
+Program INSTRUCTIONS
+
+1. Main Menu (showMainMenu)
+When the program starts, the user sees options:
+View menu & order food,
+Pay for an order,
+Reserve a table,
+View rewards points,
+View all past orders & reservations and
+Exit
+The program loops until the user chooses Exit.
+
+2. Menu & Ordering (viewMenu, orderFood)
+The menu is divided into Starters, Mains, and Drinks.
+The user can select items, which are stored in arrays:
+pastOrders[] - stores the food names
+pastPrices[] - stores their prices
+Orders are added to the current session.
+
+3.Table Reservations (reserveTable)
+The system asks for name, phone, date, time, number of guests, and seating preference.
+It validates phone numbers (must be 10 digits).
+After reserving, it confirms with a simulated SMS message.
+A reservation fee of R400 is later added to the bill.
+ There’s also a test mode reservation (reserveTableTest) to skip console input (for unit testing).
+
+4. Payment Processing (makePayment)
+Shows all items ordered + reservation fee (if any).
+Calculates the total.
+Asks for card number, CVV, and expiry date, validating each input format.
+On success:
+Archives orders into paidOrders[] and paidPrices[].
+Updates totalPaidToday.
+Adds rewards points (1 point per R100 spent).
+Resets session (clears orders & reservations).
+
+5. Rewards Points (showRewardsPoints)
+Users earn points automatically after successful payments.
+Displays current points balance.
+
+6.View All Past Orders (showPastOrders) more like a report
+Shows a table-like summary of all paid orders (not unpaid ones).
+Displays total money spent today.
+
+7. Extra Functionalities
+Test Mode (enableTestMode) → allows unit testing without loops.
+Encapsulation: hasReservation, rewardsPoints have getters and setters for controlled access.
+Inheritance : OrderSystem reuse and extend the features of Restaurant.
+
+in short, my Restaurant Ordering & Reservation System lets users:
+
+1.Browse a menu and order food.
+2.Reserve a table with customer details.
+3.Pay using validated card details.
+4.Earn rewards points for every payment.
+6.Track all paid orders and daily total.
+It simulates a basic restaurant Point of Sale (POS) + Reservation system, with input validation and session management.
